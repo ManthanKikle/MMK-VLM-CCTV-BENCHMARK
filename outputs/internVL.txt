@@ -1,0 +1,35 @@
+[1] Shooting (F048-048.png) | Latency: 5.2s | Gen: 133.69 tok/s | Recall: 0.00 | F1: 0.00 | ROUGE-L: 0.13
+**Description:**
+The image shows an office setting with several individuals seated at desks. One person in a blue shirt is crouched near the center, another in a gray shirt is seated at a desk, and a third person in a white shirt is standing at a desk on the right, appearing to be in the process of reaching for or interacting with something on the counter. The office has cubicles with desks and computers, and there are papers and office supplies visible on the desks. The background includes a reception area with a counter and chairs, and large windows allowing natural light into the room.
+
+**Incident/Crime Description:**
+The scene appears to be normal, with no visible signs of an incident or crime. The individuals seem to be engaged in their work or tasks, with no apparent signs of distress or unusual activity. The presence of papers and office supplies suggests routine office operations, and there are no weapons or objects that indicate a crime or threat. The environment looks orderly and typical of a professional office setting.
+--------------------------------------------------------------------------------
+[2] Abuse (A013-004.png) | Latency: 4.88s | Gen: 135.79 tok/s | Recall: 0.42 | F1: 0.14 | ROUGE-L: 0.13
+**Description:**
+The image shows a group of children and adults in an indoor setting, likely a school or daycare, with bright lighting. The children are standing in a line, facing towards the right side of the frame, while an adult in a red jacket appears to be interacting with one of the children. The child in red is being pushed or pulled by the adult, who is in a dynamic stance, suggesting a physical altercation. The children are dressed in various colors, including green, blue, and red, with some wearing patterned clothing. The background includes a table and a doorway, with a noticeable amount of smoke or dust in the foreground, indicating a possible disturbance or emergency.
+
+**Incident/Crime Description:**
+The scene appears to depict a physical altercation involving an adult and a child. The adult's aggressive posture and the child's reaction suggest a conflict. The presence of smoke or dust could indicate a sudden disturbance or an emergency situation, possibly escalating the tension. The children's positions and the adult's involvement in the scene suggest a breach of normalcy, potentially indicating a conflict or disciplinary issue within the setting.
+--------------------------------------------------------------------------------
+[3] Arrest (B026-215.png) | Latency: 5.09s | Gen: 135.95 tok/s | Recall: 0.33 | F1: 0.10 | ROUGE-L: 0.14
+**Description:**
+The image shows a group of individuals in a room with a light-colored floor and walls. There are five people visible: four officers in dark uniforms and one civilian. The officers appear to be restraining or escorting the civilian, who is wearing a blue jacket and gray pants. The civilian is facing the officers, and one officer is holding onto their arm. The officers are standing in a semi-circle around the civilian, with one officer positioned slightly apart from the group. There is a desk with some papers and electronic equipment in the foreground, and a chair is visible to the left. The room seems to be a corridor or a waiting area, given the presence of a door in the background.
+
+**Incident/Crime Description:**
+The scene appears to depict a law enforcement interaction, likely involving a civilian being restrained or escorted by officers. The physical actions suggest a controlled situation, possibly a search or arrest. The presence of restraining officers and the civilian's posture indicate a formal procedure, but without clear visual evidence of weapons or additional context, the nature of the incident remains unclear. The environment looks typical for a public or institutional setting, with no immediate signs of violence or distress.
+--------------------------------------------------------------------------------
+[4] Burglary (D031-112.png) | Latency: 4.87s | Gen: 131.57 tok/s | Recall: 0.38 | F1: 0.08 | ROUGE-L: 0.14
+**Description:**
+The image shows a person in a black jacket and blue jeans standing in the middle of a store aisle, interacting with items on a red counter. The individual appears to be reaching for or examining something on the counter, with their hands positioned near the items. The store is stocked with various products, including what looks like DVDs or video games on the left and other goods on the right. A trash bin is visible on the floor near the counter, and the store's interior has shelves filled with assorted products. The environment suggests a typical retail setting with no immediate signs of distress or unusual activity.
+
+**Incident/Crime Description:**
+The scene appears to be normal. There are no visible weapons or any clear indication of a crime or abnormal incident. The person seems to be engaged in routine shopping or inventory checking, as indicated by their posture and the items they are handling. The surroundings are orderly, and there are no signs of disturbance or conflict.
+--------------------------------------------------------------------------------
+[5] Road Accident (E012-009.png) | Latency: 4.82s | Gen: 135.5 tok/s | Recall: 0.67 | F1: 0.07 | ROUGE-L: 0.05
+**Description:**
+The image shows a street intersection with a silver station wagon in the foreground, positioned slightly to the left of the center. The vehicle appears to be stationary. In the background, there are several other cars, including a dark-colored SUV and a silver sedan, which seem to be in motion. A pedestrian is visible on the sidewalk to the left, walking away from the camera. The surrounding environment includes a grassy area with trees and a clear sky, indicating a suburban setting. There are no visible weapons or notable objects that suggest any immediate threat or crime.
+
+**Incident/Crime Description:**
+The scene appears to be normal, with no clear indication of an incident or crime. The silver station wagon is stationary, and the other vehicles are in motion, suggesting typical traffic flow. The pedestrian's presence does not indicate any immediate threat or abnormal activity. The overall setting and actions suggest a routine street scene without any visible signs of a crime or emergency.
+--------------------------------------------------------------------------------
